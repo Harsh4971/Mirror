@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Mirror. (dev)",
+  "version": "0.1.0",
+  "description": "Records your microphone during a meeting and shows a quick recap.",
+  "permissions": ["storage", "tabs", "tabCapture", "offscreen", "activeTab"],
+  "host_permissions": ["http://localhost:8000/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Mirror."
+  }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  body { width: 230px; margin: 0; font-family: -apple-system, system-ui, sans-serif; color: #1a1a1a; }
+  .wrap { padding: 16px; }
+  .brand { display:flex; align-items:center; gap:8px; font-size:15px; font-weight:600; margin-bottom:4px; }
+  .dot { color:#2f6fd6; }
+  p { font-size:12px; color:#666; line-height:1.5; margin:0 0 14px; }
+  button { width:100%; border:none; background:#2f6fd6; color:#fff; font-size:13px;
+           padding:9px; border-radius:8px; cursor:pointer; }
+  button:hover { background:#275fb8; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">Mirror<span class="dot">.</span></div>
+    <p>Open the recorder, then start it when your meeting begins.</p>
+    <button id="open">Start a session</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
